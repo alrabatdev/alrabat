@@ -7,23 +7,18 @@ import { FadeIn } from "../animations/FadeIn";
 import { cn } from "../../lib/utils";
 import { useShouldReduceMotion } from "../../hooks/useShouldReduceMotion";
 
-const getIconPath = (slug: string) => {
-  switch (slug) {
-    case "foundations":
-      return "/logos/icons/Alrabat Foundation PNG.png";
-    case "marine":
-      return "/logos/icons/Alrabat Marine PNG.png";
-    case "ground-improvement":
-      return "/logos/icons/Alrabat Ground Improvement PNG.png";
-    case "infrastructure":
-      return "/logos/icons/Alrabat Infrastructure PNG.png";
-    case "equipment":
-      return "/logos/icons/Alrabat Equipment PNG.png";
-    case "specialized-engineering":
-    default:
-      return "/logos/icons/Alrabat SE PNG.png";
-  }
-};
+const DIVISION_ICON_SLUGS = [
+  "foundations",
+  "marine",
+  "ground-improvement",
+  "infrastructure",
+  "specialized-engineering",
+];
+
+const getIconPath = (slug: string) =>
+  DIVISION_ICON_SLUGS.includes(slug)
+    ? `/logos/icons/${slug}.png`
+    : "/logos/icons/specialized-engineering.png";
 
 const getOptimizedDivisionImage = (url: string) => {
   // Supabase Image Transform (/render/image/) requires a Pro plan.

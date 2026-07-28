@@ -15,7 +15,7 @@ export const Footer = () => {
       <div className="container-custom grid grid-cols-1 gap-12 mb-16 relative md:grid-cols-2 lg:grid-cols-[minmax(0,1.3fr)_minmax(15rem,0.85fr)_minmax(15rem,0.85fr)] lg:gap-x-24 lg:gap-y-12 lg:items-start">
         {/* Brand */}
         <div className="space-y-2 max-w-[34rem] lg:pr-8">
-          <Logo className="-ml-60 md:-ml-14 lg:-ml-44 -mt-10" />
+          <Logo variant="footer" className="mb-6" />
           <div className="space-y-4 max-w-[29rem]">
             <p className="text-neutral-300 text-sm leading-relaxed text-justify">
               "THE BOND OF SUCCESS"
@@ -88,14 +88,6 @@ export const Footer = () => {
                 className="hover:text-white transition-colors"
               >
                 Marine
-              </Link>
-            </li>
-            <li>
-              <Link
-                to="/divisions/equipment"
-                className="hover:text-white transition-colors"
-              >
-                Equipment
               </Link>
             </li>
             <li>

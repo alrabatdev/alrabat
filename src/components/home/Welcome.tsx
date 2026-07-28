@@ -28,7 +28,7 @@ export const Welcome = () => {
               Alrabat Specialized Engineering, a subsidiary of the Rabat
               Business Group (est. 1980), delivers fully integrated ground
               solutions across specialized engineering, foundations, ground
-              improvement, infrastructure, marine, and equipment services. We
+              improvement, infrastructure, and marine services. We
               unite expertise, people, and technology to deliver safe, efficient
               outcomes across the full project lifecycle.
             </p>

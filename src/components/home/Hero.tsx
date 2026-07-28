@@ -57,7 +57,7 @@ export const Hero = () => {
           {/* <FadeIn direction="up" delay={0.2} duration={1.2}>
             <div className="flex justify-center mb-6">
               <img
-                src="/logos/icons/Alrabat SE PNG.png"
+                src="/logos/icons/specialized-engineering.png"
                 alt="Alrabat SE Logo"
                 className="h-32 md:h-40 w-auto object-cover opacity-90"
               />

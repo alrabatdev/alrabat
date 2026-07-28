@@ -25,7 +25,7 @@ export const Divisions = () => {
             Integrated Ground Solutions
           </h1>
           <p className="text-xl text-neutral-300 max-w-3xl leading-relaxed">
-            Alrabat operates through six specialized divisions, each a leader in
+            Alrabat operates through five specialized divisions, each a leader in
             its field, working together to deliver turnkey engineering solutions
             for the most complex challenges.
           </p>

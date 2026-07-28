@@ -20,12 +20,11 @@ export default {
           border: "#E5E7EB",
         },
         division: {
-          foundations: "#961E1E",
-          ground: "#996200",
-          infrastructure: "#703000",
-          marine: "#005C9B",
-          equipment: "#137C1A",
-          consulting: "#4B5563",
+          se: "#F05B22",
+          foundations: "#660A22",
+          ground: "#00763E",
+          infrastructure: "#925B24",
+          marine: "#005D9C",
         },
       },
       fontFamily: {

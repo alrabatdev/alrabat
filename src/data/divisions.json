@@ -57,7 +57,7 @@
     "id": "div-2",
     "name": "Foundations",
     "slug": "foundations",
-    "accentColor": "#8B0000",
+    "accentColor": "#660A22",
     "heroImage": "https://yhidsiecvccoeillkjvq.supabase.co/storage/v1/object/public/media/division-heroes/foundations.jpg",
     "heroVideo": "/hero.mp4",
     "summary": "Comprehensive foundation and ground support solutions from site preparation to deep foundations and slope stabilization.",
@@ -105,7 +105,7 @@
     "id": "div-3",
     "name": "Ground Improvement",
     "slug": "ground-improvement",
-    "accentColor": "#B7892B",
+    "accentColor": "#00763E",
     "heroImage": "https://yhidsiecvccoeillkjvq.supabase.co/storage/v1/object/public/media/division-heroes/ground-improvement.jpg",
     "heroVideo": "/hero.mp4",
     "summary": "Specialized ground improvement solutions that enhance soil performance and provide efficient alternatives to deep foundations.",
@@ -162,7 +162,7 @@
     "id": "div-4",
     "name": "Infrastructure",
     "slug": "infrastructure",
-    "accentColor": "#5D4037",
+    "accentColor": "#925B24",
     "heroImage": "https://yhidsiecvccoeillkjvq.supabase.co/storage/v1/object/public/media/division-heroes/infrastructure.jpg",
     "heroVideo": "/hero.mp4",
     "summary": "End-to-end infrastructure delivery including roads, utilities, drainage, and trenchless works for diverse developments.",
@@ -228,7 +228,7 @@
     "id": "div-5",
     "name": "Marine",
     "slug": "marine",
-    "accentColor": "#0066CC",
+    "accentColor": "#005D9C",
     "heroImage": "https://yhidsiecvccoeillkjvq.supabase.co/storage/v1/object/public/media/division-heroes/marine.jpg",
     "heroVideo": "/hero.mp4",
     "summary": "Design, construction, and maintenance of marine and coastal infrastructure for ports, marinas, and shoreline protection.",
@@ -279,55 +279,6 @@
       "Dredging",
       "Coastal Protection",
       "Port Maintenance"
-    ],
-    "relatedProjectSlugs": []
-  },
-  {
-    "id": "div-6",
-    "name": "Equipment",
-    "slug": "equipment",
-    "accentColor": "#1E7E34",
-    "heroImage": "https://yhidsiecvccoeillkjvq.supabase.co/storage/v1/object/public/media/division-heroes/equipment.jpg",
-    "heroVideo": "/hero.mp4",
-    "summary": "Specialized maintenance, repair, and technical support services for piling rigs and construction machinery.",
-    "introSection": {
-      "title": "EQUIPMENT & MAINTENANCE",
-      "description": "Alrabat Equipment provides preventive and corrective maintenance for piling rigs, drilling equipment, and associated machinery to ensure safe and reliable operations across all sites.",
-      "services": [
-        {
-          "title": "PREVENTIVE & CORRECTIVE MAINTENANCE",
-          "description": "Routine maintenance programs to maximize uptime and reduce failures."
-        },
-        {
-          "title": "HYDRAULIC, ELECTRICAL & MECHANICAL REPAIRS",
-          "description": "Diagnostics, repair, and overhauling of key equipment systems."
-        },
-        {
-          "title": "MACHINING & LATHE SERVICES",
-          "description": "Fabrication, modification, and repair of mechanical parts."
-        },
-        {
-          "title": "DRILLING TOOLS SERVICES",
-          "description": "Manufacturing, repair, and hardfacing of drilling tools."
-        },
-        {
-          "title": "INSPECTION & QUALITY CONTROL",
-          "description": "Testing and inspection of components before return to operation."
-        }
-      ]
-    },
-    "capabilities": [
-      "Maintenance, repair & overhaul (MRO)",
-      "Hydraulic, electrical & mechanical diagnostics",
-      "Machining, fabrication & component repair",
-      "Drilling tools manufacturing & hardfacing",
-      "Inspection, testing & QA/QC"
-    ],
-    "keyServices": [
-      "Maintenance Services",
-      "Repairs & Overhauls",
-      "Machining & Tools",
-      "Quality Control"
     ],
     "relatedProjectSlugs": []
   }

@@ -173,7 +173,7 @@ export const About = () => {
                 {
                   year: "Today",
                   title: "Integrated Solutions",
-                  desc: "A leader in six specialized divisions, delivering turnkey projects across the region.",
+                  desc: "A leader in five specialized divisions, delivering turnkey projects across the region.",
                 },
               ].map((item, index) => (
                 <motion.div
